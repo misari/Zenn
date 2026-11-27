@@ -80,7 +80,7 @@ Obsidianの「設定 → コミュニティプラグイン → 閲覧」で、�
 - **Longform**  
   原稿を一話ずつ別ファイルで書いて、好きな順に並べ、必要なときに一つの本文ファイルへまとめて出力できる。私は一話ごとに執筆して、最後に通して読みながら推敲するときに使っている。[配布ページ](https://community.obsidian.md/plugins/longform)・[詳しい使い方を書いた記事](https://zenn.dev/misari/articles/331eb9995e2e8b)
   
-![](/images/obsidian_pc.png)
+![](/images/obsidian_pc.jpg)
   *Macで原稿を開いた画面。ルビと字下げも、こんなふうに表示されて素敵ですね*
 
 ![](/images/obsidian_sp.png)
